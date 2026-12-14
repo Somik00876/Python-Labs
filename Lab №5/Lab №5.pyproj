@@ -4,7 +4,7 @@
     <SchemaVersion>2.0</SchemaVersion>
     <ProjectGuid>3bb9cd3d-2549-47a2-9406-cbe224e358d7</ProjectGuid>
     <ProjectHome>.</ProjectHome>
-    <StartupFile>Laboratory_5\Task_1.py</StartupFile>
+    <StartupFile>Laboratory_5\lab05.py</StartupFile>
     <SearchPath>
     </SearchPath>
     <WorkingDirectory>.</WorkingDirectory>
@@ -21,8 +21,7 @@
     <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
   </PropertyGroup>
   <ItemGroup>
-    <Compile Include="Laboratory_5\Task_1.py" />
-    <Compile Include="Laboratory_5\класс1.py" />
+    <Compile Include="Laboratory_5\lab05.py" />
   </ItemGroup>
   <ItemGroup>
     <Folder Include="Laboratory_5\" />
