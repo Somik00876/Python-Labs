@@ -22,7 +22,12 @@
   </PropertyGroup>
   <ItemGroup>
     <Compile Include="Laboratory_4\Task _1.py" />
-    <Compile Include="Laboratory_4\модуль1.py" />
+    <Compile Include="Laboratory_4\Task_3.py" />
+    <Compile Include="Laboratory_4\Task_2.py" />
+    <Compile Include="Laboratory_4\Task_4.py" />
+    <Compile Include="Laboratory_4\Task_5.py" />
+    <Compile Include="Laboratory_4\Task_6.py" />
+    <Compile Include="Laboratory_4\Task_Var_1.py" />
   </ItemGroup>
   <ItemGroup>
     <Folder Include="Laboratory_4\" />
